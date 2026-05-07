@@ -1,8 +1,8 @@
-# Grandy LMS - Plataforma de Aprendizagem Corporativa
+# RH 360 - Da Execução à Estratégia
 
-![Grandy Logo](./client/public/logo-grandy.jpg)
+![RH 360 Logo](./client/public/logo-grandy.jpg)
 
-Plataforma de Educação a Distância (EAD) especializada em **Psicologia Organizacional e Gestão de Recursos Humanos**, desenvolvida com tecnologias modernas e arquitetura escalável.
+Plataforma de Educação a Distância (EAD) especializada em **Desenvolvimento em Recursos Humanos**, conectando o operacional ao pensamento estratégico. Desenvolvida com tecnologias modernas e arquitetura escalável.
 
 ## 📋 Índice
 
@@ -24,7 +24,7 @@ Plataforma de Educação a Distância (EAD) especializada em **Psicologia Organi
 
 ## 🎯 Visão Geral
 
-O **Grandy LMS** é uma plataforma completa de aprendizagem que oferece uma experiência integrada para alunos e administradores. A plataforma foi desenvolvida com foco em:
+O **RH 360** é uma plataforma completa de aprendizagem que oferece uma experiência integrada para alunos e administradores. A plataforma foi desenvolvida com foco em:
 
 - **Experiência do Usuário:** Interface intuitiva e responsiva
 - **Segurança:** Autenticação OAuth, validação de dados, controle de acesso por papel
@@ -35,7 +35,7 @@ O **Grandy LMS** é uma plataforma completa de aprendizagem que oferece uma expe
 
 | Perfil | Descrição |
 |--------|-----------|
-| **Alunos** | Profissionais de RH que desejam se desenvolver em Psicologia Organizacional |
+| **Alunos** | Profissionais de RH que desejam evoluir do operacional para a estratégia |
 | **Administradores** | Gestores da plataforma responsáveis por conteúdo e relatórios |
 | **Instrutores** | Criadores de cursos e gerenciadores de módulos |
 
