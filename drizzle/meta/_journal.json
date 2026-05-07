@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1778155647386,
+      "tag": "0000_married_princess_powerful",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1778155906635,
+      "tag": "0001_flat_nekra",
+      "breakpoints": true
+    }
+  ]
+}
